@@ -55,7 +55,7 @@ export const updateSearchCount = async (searchTerm, movie) => {
 
 export const getTrendingMovies = async () => {
     try {
-       const result = await database.listRows({ DATABASE_ID, COLLECTION_ID, queries: [
+       const result = await database.listRows({ databaseId: DATABASE_ID, tableId: COLLECTION_ID, queries: [
         Query.limit(5),
         Query.orderDesc('count')
        ]}) 
